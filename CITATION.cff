@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the archived version and specify the component used."
+title: "AI Coding Network Bench: Upload timeouts and missing first-text measurements"
+type: software
+version: "1.0.0"
+date-released: 2026-12-26
+authors:
+  - name: "Network Observatory"
+repository-code: "https://github.com/Antonio-NERV/ai-coding-network-bench"
+license: MIT
+keywords:
+  - network-measurement
+  - latency
+  - streaming
+  - python
+  - dataset
+  - coding-agents

@@ -1,0 +1,21 @@
+{
+  "title": "AI Coding Network Bench: Upload timeouts and missing first-text measurements",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Network Observatory"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "network-measurement",
+    "latency",
+    "streaming",
+    "python",
+    "dataset",
+    "coding-agents"
+  ],
+  "description": "Four tables and offline Python checks examine whether small web checks represent uploads and whether latency summaries describe text arrival. One route returned a first byte 77 ms earlier but both of its 4 MiB uploads timed out. Of 3,134 successful calls only 82 had a first-text timing. Heterogeneous clocks and selected cohorts limit interpretation. Bilingual documentation in English and Chinese. Published under the project pseudonym Network Observatory. OpenAI Codex assisted with preparation, programming, testing and translation. No live experiments were performed for this release."
+}
