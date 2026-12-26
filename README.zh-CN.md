@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文** · [公开数据](data/) · [分析脚本](analyze.py)
 
-[v1.0.0](https://github.com/Antonio-NERV/ai-coding-network-bench/releases/tag/v1.0.0) · [MIT](LICENSE) · [引用](CITATION.cff) · [文件校验](SHA256SUMS)
+[v1.0.0](https://github.com/Antonio-NERV/ai-coding-network-bench/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25657158](https://doi.org/10.5281/zenodo.25657158) · [Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/ai-coding-network-bench) · [MIT](LICENSE) · [引用](CITATION.cff) · [文件校验](SHA256SUMS)
 
 小网页打开得快，AI 编程请求就会顺畅吗？一次历史排查中，线路 B1 收到小网页首字节比 A1 **早 77 毫秒**。对比 4 MiB 上传，B1 两次都超时，A1 两次都在四秒内完成。网页和上传使用不同目标与计时终点，这组案例提示我们同时保留小请求和上传结果。
 

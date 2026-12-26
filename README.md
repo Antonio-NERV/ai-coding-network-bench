@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Data](data/) · [Analysis](analyze.py)
 
-[v1.0.0](https://github.com/Antonio-NERV/ai-coding-network-bench/releases/tag/v1.0.0) · [MIT](LICENSE) · [Cite](CITATION.cff) · [Checksums](SHA256SUMS)
+[v1.0.0](https://github.com/Antonio-NERV/ai-coding-network-bench/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25657158](https://doi.org/10.5281/zenodo.25657158) · [Hugging Face](https://huggingface.co/datasets/Antonio-Nerv/ai-coding-network-bench) · [MIT](LICENSE) · [Cite](CITATION.cff) · [Checksums](SHA256SUMS)
 
 How much can a fast web response tell us about an AI coding session? In two historical checks, one route returned a small page's first byte **77 ms earlier** than the other. Both of its 4 MiB uploads timed out. The other route finished both uploads in under four seconds. The targets and clocks differed, so this example motivates recording upload outcomes alongside small checks.
 
